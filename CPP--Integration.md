@@ -17,7 +17,7 @@ def main() -> int{
 ```
 Here is a example of using the c++ file io to read a file and pass the string to the SDN programming language.
 
-When using the c++ integration, you should use CPP{ and }CPP and write your c++ code in it. We can call it **c++ domain**.
+When using the c++ integration, you should use CPP{ and }CPP and write your c++ code in it. We can call it c++ domain.
 The identifiers can be used universally both in and out of c++ domain. In the example, we can see string file_path and string s is used both in and out of c++ domain.
 However, you cannot use **in** out of c++ domain because **in** is a keyword of NAPL.
 
