@@ -1,9 +1,9 @@
 
 ### NAPL Network Statements
-
-#### Attribute Statement
-You can add a pre_defined attribute to an object which extends the sdn_object.
-The statement syntax is:
+The network statements consist of three parts, the attribute statements, the graph statements and routing statements.
+#### Attribute Statements
+You can add a pre-defined attribute to an object which extends the **sdn_object** class.
+The syntax is:
 ```napl
 obj <- a b
 ```
@@ -13,17 +13,15 @@ obj <- a b
 
 - b: attribute value
 
-Note: the type of attribute should extend from the basic attribute class: attribute
+Note: attribute should extend from the basic attribute class: **Attribute**
 
+You can also get a attribute from any network object.
 
-
-You can also get a attribute from any object.
-
-The statement of the syntax is: 
+The syntax is: 
 ```napl
 obj -> a
 ```
-- obj: the object with added attribute
+- obj: the object with network attributes
 
 - a: the attribute name
 
@@ -33,7 +31,7 @@ The attribute can also be updated easily:
 ```napl
 obj -> a = b
 ```
-- obj: the object with added attribute
+- obj: the object with network attributes
 
 - a: the attribute name
 
@@ -93,7 +91,7 @@ Graph new_graph2 = g ~ linkA
 Graph new_graph3 = g ~ serviceA
 ```
 
-You can also get the maximum subgraph satisfying certain given constraints:
+You can also get the maximum sub-graph satisfying certain given constraints:
 
 ```napl
 g ~ cons
@@ -111,9 +109,9 @@ Graph new_graph2 = g ~ Delay > 2.2 and HopCount < 3
 
 #### Routing Statements
 
-Declarative "find_path" statement describes a domain-specific requirement in the form of demands that specify the properties of the target path.
+Declarative routing statements describe domain-specific requirements in the form of demands that specify the properties of the target path.
 
-The syntax of routing statement:
+The syntax of routing statements:
 
 ```napl
 dmd ::= n -> n [min w] [where cons]
@@ -127,12 +125,10 @@ find_path <dmds> in G [with f]
 - G: graph topology
 - f: algorithmic function
 
-You can refer to our paper for details.
-
 The example is shown as follow:
 ```napl
 find_path <A -> B min func_weight where cons> in g with func_route
 ```
 
-This example means find a path from node A to node B in graph topology g with algorithm func_route and optimization objective func_weight.
+This example aims to find a path from node A to node B in graph topology g with algorithm func_route and optimization objective func_weight.
 
