@@ -25,7 +25,7 @@ Let's go through this program line by line:
 ```napl
 # my first program in NAPL
 ```
-"#" for comment means same as the "//" in c++ and only one-line comment is allowed.
+*#* for comment means the same as *//* in c++ and only one-line comment is allowed.
 
 The comment line will be translated to c++ file directly
 
@@ -33,9 +33,9 @@ The comment line will be translated to c++ file directly
 ```napl
 def main()->int
 ```
-This line defines the function whose name is "main"*. The return type of "main" function is an integer. The parameter set of main function is empty.
+This line defines the function whose name is **main***. The return type of **main** function is an integer. The parameter set of main function is empty.
 
-*main function should appear at least once in NAPL.
+***main** function should appear exactly once in NAPL.
 
 ##### Line 3 and 5:
 ```napl
@@ -48,12 +48,11 @@ The open brace indicates the beginning of main's function definition and the clo
 ```napl
 print("Hello World!")
 ```
-This line is a statement, which uses the function defined in the NAPL
-library and print the string.
+This line is a statement, which uses the function defined in internal library and print the string.
 
 
 #### Constants
-The NAPL constants includes the number constant, the boolean constant and the string constant
+The NAPL constants include the number constants, the Boolean constants and the string constants.
 ```napl
 # number constants
 1
@@ -66,7 +65,6 @@ false
 # string constants
 "Hello SPL!"
 ```
-
 
 #### Variables and Types
 ##### Identifiers
@@ -84,14 +82,14 @@ and, map, elif, set, return, string, int, in, None, private, else, break, Link, 
     - float
     - string
 
-- Collection Type
+- Collection Types
     - list
     - set
     - map
 
 - Class
 
-- Network Type
+- Network Types
     - Node
     - Link
     - Path
@@ -99,22 +97,22 @@ and, map, elif, set, return, string, int, in, None, private, else, break, Link, 
     - Graph
 
 ##### Declaration and Initialization of Variables
-```sdn
-# you can use the #-start line as a comment, the compiler will ommit them
-# and it will be moved to the compiled result without any changes
+```napl
+# you can use the #-start line as a comment, the compiler will omit them
+# and it will be moved to the compiled C++ code without any changes
 
-# declare a int variable, whose name is i
+# declare an int variable, whose name is i
 int i
 
 # declare a variable 'a' of A class
 A a
 
-# declare a float f, ...
+# declare a variables of different types
 float f
 string s
 bool b
 
-# declare a network-related object, node
+# declare network-related objects
 Node n
 Link l
 graph g
@@ -128,11 +126,11 @@ Node n = new Node()
 ```
 
 #### Statements and Flow Control
-A simple SPL statement is each of the individual instructions of a program, like the variable declarations and expressions seen in previous sections. They always start with a new line, and are executed in the same order in which they appear in a program.
+A simple NAPL statement is each of the individual instructions of a program, like the variable declarations and expressions seen in previous sections. They always start with a new line, and are executed in the same order in which they appear in a program.
 
 But programs are not limited to a linear sequence of statements. SPL provides flow control statements that serve to specify what has to be done by our program, when, and under which circumstances.
 
-Many of the flow control statements explained in this section require a generic (sub)statement as part of its syntax. This statement may either be a simple SPL statement, -such as a single instruction - or a compound statement. A compound statement is a group of statements, but all grouped together in a block, enclosed in curly braces: {}:
+Many of the flow control statements explained in this section require a generic (sub)statement as part of its syntax. This statement may either be a simple NAPL statement, such as a single instruction, or a compound statement. A compound statement is a group of statements, but all grouped together in a block, enclosed in curly braces: {}:
 ```c++
 { 
     statement1 
@@ -140,15 +138,15 @@ Many of the flow control statements explained in this section require a generic 
     statement3
 } 
 ```
-The entire block is considered as a single statement (composed itself of multiple substatements). Whenever a generic statement is part of the syntax of a flow control statement, this can either be a simple statement or a compound statement.
+The entire block is considered as a single statement (composed itself of multiple sub-statements). Whenever a generic statement is part of the syntax of a flow control statement, this can either be a simple statement or a compound statement.
 
 #### Selection Statements
-The if keyword is used to execute a statement or block, if, and only if, a condition is fulfilled. Its syntax is:
+The **if** keyword is used to execute a statement or block, if, and only if, a condition is fulfilled. Its syntax is:
 ```python
 if condition
     statement 
 elif condition 
-    statment
+    statement
 else
     statement
 ```
@@ -187,7 +185,7 @@ continue
 #### Functions
 Functions allow to structure programs in segments of code to perform individual tasks.
 
-In SPL, a function is a group of statements that is given a name, and which can be called from some point of the program. The most common syntax to define a function is:
+In NAPL, a function is a group of statements that is given a name, and which can be called from some point of the program. The most common syntax to define a function is:
 
 ```napl
 def name(parameter1, parameter2, ...) -> type {
@@ -213,21 +211,21 @@ def name(parameters){
 
 #### Containers
 
-Containers include the list, set and map. They can be initiated with following methods:
+Containers include the list, set and map. They can be initiated with the following methods:
 ```napl
 list<int> l_1 = [1,2,3]
 set<int> s = {1,2,3}
 map<int, int> m = {1:2,2:4}
 ```
 
-It is easy to get and set items from the containers:
+It is easy to get and set items from containers:
 ```napl
 int 1 = l_1[0]
 int v = m[2]
 ```
 
 ### Compound-For Statement
-you can use compound-for statement to build a collection quickly
+you can use compound-for statement to build a collection object quickly.
 
 The syntax of compound-for statement is shown below:
 ```c++
