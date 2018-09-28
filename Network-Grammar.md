@@ -136,6 +136,3 @@ find_path <A -> B min func_weight where cons> in g with func_route
 
 This example means find a path from node A to node B in graph topology g with algorithm func_route and optimization objective func_weight.
 
-### Internal Libraries
-
-The internal library serves as the run-time environment of NAPL, which consists of the network objects, practical routing algorithms, and several additional ingredients, e.g., logger, utility functions, and I/O interfacing.
