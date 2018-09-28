@@ -1,2 +1,3 @@
 Welcome to the NAPL wiki!
-## dfdfd
+
+Here you will see details about the structure and usage of NAPL.
