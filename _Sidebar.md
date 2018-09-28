@@ -4,6 +4,6 @@
 
 [Network Grammar](https://github.com/CPS-SKLCS/NAPL/wiki/Network-Grammar)
 
-[Internal Library](https://github.com/CPS-SKLCS/NAPL/wiki/Internal-Libraries)
+[Internal Library](https://github.com/CPS-SKLCS/NAPL/wiki/Internal-Library)
 
 [CPP Integration](https://github.com/CPS-SKLCS/NAPL/wiki/CPP--integration)
